@@ -11,17 +11,18 @@ Janelle's Boxes:
 
 Adam's Boxes:
 
-- 
--
--
--
+- dhcp1
+- dhcp2
+- w1
+- w2
+- fw1
 
 Adie's Boxes:
 
-- 
--
--
--
+- dc1
+- dc2
+- docker1
+- util1
 
 # Milestones:
 
