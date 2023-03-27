@@ -6,9 +6,7 @@ Janelle's Boxes:
 
 - dfs1
 - dfs2
-
 - mgmt01
-
 - mgmt02
 
 Adam's Boxes:
