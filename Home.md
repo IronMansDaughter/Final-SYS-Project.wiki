@@ -12,21 +12,15 @@ Janelle's Boxes:
 Adam's Boxes:
 
 - 
-
 -
-
 -
-
 -
 
 Adie's Boxes:
 
 - 
-
 -
-
 -
-
 -
 
 # Milestones:
