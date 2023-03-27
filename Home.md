@@ -2,6 +2,35 @@ Welcome to the Final-Network-Project wiki!
 
 # Planning:
 
+Janelle's Boxes:
+
+- dfs1
+
+- dfs2
+
+- mgmt01
+
+- mgmt02
+
+Adam's Boxes:
+
+- 
+
+-
+
+-
+
+-
+
+Adie's Boxes:
+
+- 
+
+-
+
+-
+
+-
 
 # Milestones:
 
