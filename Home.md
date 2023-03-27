@@ -11,3 +11,7 @@ Welcome to the Final-Network-Project wiki!
 
 ![image](https://user-images.githubusercontent.com/90567442/227971868-283e21b7-ad2e-4662-bc1c-b05ab926660f.png)
 
+# Accounts and Passwords:
+
+- All account names should be " ".
+- All passwords should be " ". 
