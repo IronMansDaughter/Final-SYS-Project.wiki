@@ -4,12 +4,9 @@
 
 # Milestones:
 
-![image](https://user-images.githubusercontent.com/90567442/227971326-1d634e8f-5fae-4fc3-8e5e-ad1323d09850.png)
-![image](https://user-images.githubusercontent.com/90567442/227971128-3fccc9cf-0ae8-4bd2-a0ba-0a8283ba89c3.png)
-
+![image](https://user-images.githubusercontent.com/90567442/227971735-ea6b737d-7d83-4657-8ab9-8089b53f1c9f.png)
 
 # IP addresses:
 
-![image](https://user-images.githubusercontent.com/90567442/227970654-990f6bd9-3fde-4411-8bfe-07e74ad4e7e7.png)
-![image](https://user-images.githubusercontent.com/90567442/227970791-edad740b-6ee2-49bd-86cf-20827160a9fc.png)
+![image](https://user-images.githubusercontent.com/90567442/227971868-283e21b7-ad2e-4662-bc1c-b05ab926660f.png)
 
