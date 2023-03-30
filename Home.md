@@ -34,5 +34,5 @@ Adie's Boxes:
 
 # Accounts and Passwords:
 
-- All account names should be " ".
-- All passwords should be " ". 
+- All account names should be "SYS265Admin".
+- All passwords should be "SYS265Admin". 
