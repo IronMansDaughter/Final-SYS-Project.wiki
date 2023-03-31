@@ -15,13 +15,27 @@ Adds sudo privileges to the user
 
 - `usermod -aG sudo <name>` 
 
-Switches the user to your newly made sudo account
+Switches the user to your newly made sudo user
 
 - `su - <name>` 
 
-
+Below is an example image showing my newly made sudo user:
 
 ![image](https://user-images.githubusercontent.com/90567442/228910507-3d894254-a6a7-4214-9671-c4fdc961b394.png)
+
+# Configuring Hostname:
+
+Use vi editor to locate and open the file, "/etc/hostname"
+
+Open this with sudo permissions and then edit the hostname there to the one you want
+
+- `sudo vi /etc/hostname`
+
+Quit and save file
+
+- `:wq`
+
+Example image of what new hostname is after editing file
 
 ![image](https://user-images.githubusercontent.com/90567442/228911532-28bc284a-1c0c-4a9a-96ba-fb2edee0f703.png)
 
