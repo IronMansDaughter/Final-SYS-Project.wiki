@@ -28,5 +28,20 @@ Your settings should look like this:
 
 # Configuring DNS Records
 
+Steps:
+
+- Right click on DNS on the left side menu bar and the select DNS manager
+
+- Once inside the DNS manager navigate to the forward look up zone and start adding AAA records for all your boxes
+
+- Then create a reverse zone and then create all the PTR records
+
+The forward zone records should look something like this:
+
+![image](https://user-images.githubusercontent.com/90567442/229225594-b2ed43ea-8f96-4a5e-8959-55cd3c6af69c.png)
+
+The reverse zone should look something like this:
+
+![image](https://user-images.githubusercontent.com/90567442/229225686-de66dc9f-ba67-4e1d-81db-5ede1d5ecef1.png)
 
 
