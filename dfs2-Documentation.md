@@ -12,6 +12,7 @@
 
 - When the computer asks if you want to change your computer's name become restarting, say yes and change the name to dfs2 -> then enter the user(sys265.local\Administrator)now you can restart the computer when prompted to.
 
+`Adding the server to server manager`
 
 - Navigate to management1 and add the server by right clicking all servers on the left side menu bar ->then dns lookup dfs2 and add the server
 
