@@ -19,6 +19,6 @@
 
 # Netplan File Configuration:
 
-Use the vi editor and locate the file " "
+Use the vi editor and locate the file "etc/ "
 
 ![image](https://user-images.githubusercontent.com/90567442/228910351-f9d7b102-8782-4af8-869a-9b69a1540b93.png)
