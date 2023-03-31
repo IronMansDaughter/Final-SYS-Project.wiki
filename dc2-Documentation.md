@@ -1,3 +1,4 @@
+# dc2 Configuration
 l. Just like before with our steps for "dc1"
 2. Create new password 
 3. Go into "sconfig" 
