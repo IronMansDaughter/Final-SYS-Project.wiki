@@ -4,7 +4,7 @@
 
 - sconfig
 
-- Select 8 -> then select 1 -> then select 1 -> now input your ip address and subnet
+- Select 8 -> then select 1 -> then select 1 -> now input your ip address(172.16.1.6) and subnet(255.255.255.0)
 
 - Next select 2 and input DNS server address(172.16.1.12) and then input address for alternate DNS server(172.16.1.13).
 
