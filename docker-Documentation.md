@@ -10,3 +10,13 @@
 6. After this to apply these changes you want to do “sudo netplan apply”
 7. Then you can change your hostname by going to /etc/hostname changing it to whatever you would like then again “sudo netplan apply” 
 8. Now it is time to install docker 
+# Installing Docker 
+9. sudo apt update 
+10. sudo apt install apt-transport-https ca-certificates curl software-properties-common
+11. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+12. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable" 
+13. apt-cache policy docker-ce
+# Executing Docker Command Without Sudo 
+14. sudo usermod -aG docker ${USER}
+15. su - ${USER}
+16. groups (this confirms that you are now added to the docker group) 
