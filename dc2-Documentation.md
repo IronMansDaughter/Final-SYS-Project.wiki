@@ -1,5 +1,5 @@
 # dc2 Configuration
-l. Just like before with our steps for "dc1"
+1. Just like before with our steps for "dc1"
 2. Create new password 
 3. Go into "sconfig" 
 4. Everything is same before Except the IP address and Preffered DNS address is 172.16.1.13 instead of 12
