@@ -23,7 +23,7 @@ Below is an example image showing my newly made sudo user:
 
 ![image](https://user-images.githubusercontent.com/90567442/228910507-3d894254-a6a7-4214-9671-c4fdc961b394.png)
 
-# Configuring Hostname:
+# Hostname Configuration:
 
 Use vi editor to locate and open the file, "/etc/hostname"
 
