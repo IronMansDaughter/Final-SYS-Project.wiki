@@ -23,3 +23,10 @@ Your settings should look like this:
 - Right click on all servers and click add a server -> then DNS lookup your DC server ip address -> then add the server 
 
 - To fix the Kerberos error just right click on the server and select manage as and then input your user and the password and then the server should come online
+
+- Also don't forget to install the tools and features on management like AD tools, etc.
+
+# Configuring DNS Records
+
+
+
