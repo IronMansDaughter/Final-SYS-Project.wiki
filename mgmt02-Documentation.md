@@ -49,4 +49,4 @@ Change and configure the netplan file with the addresses and information that yo
 
 Example image below:
 
-![image](https://user-images.githubusercontent.com/90567442/228910351-f9d7b102-8782-4af8-869a-9b69a1540b93.png)
+![image](https://user-images.githubusercontent.com/90567442/229310040-620fbc74-b812-4e26-8e08-086773d69be5.png)
