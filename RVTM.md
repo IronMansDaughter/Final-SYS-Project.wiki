@@ -14,6 +14,5 @@
 | 12. yum | Use Ansible to install a yum package.
 | 13. Linux Local | Use Ansible to add a new Linux local user can be an SSH user or one with a password.
 | 14. Domain User | Use Ansible to add a new Windows domain user.
-| 15. Tech Journal | Document Build and Config for the systems and their services. Any relevant config should be in your repo and linked to appropriately from your Wiki.
-Docker, DHCPx, DCx, MGMT2, DFSx and Util
+| 15. Tech Journal | Document Build and Config for the systems and their services. Any relevant config should be in your repo and linked to appropriately from your Wiki. Docker, DHCPx, DCx, MGMT2, DFSx and Util
 | 16. Demo | A professional demonstration using the screencasting software of your choice. You will need to experiment with this to determine the best way to present and capture as a remote team. Recording a google meet might be the most straight forward. Negative points will be assessed for a sloppy presentation.
