@@ -6,8 +6,9 @@
 5. Sense this is either running or not running as a main dns server we DO NOT have to put down a alternate DNS server address 
 6. Then changed the hostname to "dc1"
 7. Box gets restarted and we are ready to install ADDS 
-8. "powershell" 
-9. "Install-WindowsFeature AD-Domain-Services-IncludeMangementTools"
-10."Install-ADDSForest -DomainName sys265.local" 
-11. Restart your box then add it to your records on mgmt1 
-12. After this your ADDS and DNS services are ready to go. 
+# DNS Configuration 
+1.. "powershell" 
+2. "Install-WindowsFeature AD-Domain-Services-IncludeMangementTools"
+3."Install-ADDSForest -DomainName sys265.local" 
+4. Restart your box then add it to your records on mgmt1 
+5. After this your ADDS and DNS services are ready to go. 
