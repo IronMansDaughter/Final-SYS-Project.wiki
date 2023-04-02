@@ -30,7 +30,7 @@ Adie's Boxes:
 
 # Requirements and Tests
 
-[[ rvtm ]]
+[[ * rvtm ]]
 
 # IP addresses:
 
