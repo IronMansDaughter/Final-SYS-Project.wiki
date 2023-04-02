@@ -11,7 +11,11 @@
 ### GUI configuration:
 
 Hostname: fw1
+
 Domain: sys265.local
+
 Primary DNS: 8.8.8.8
+
 RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+
 Change the password!
