@@ -37,3 +37,4 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
 ```
 4. Restart DHCPD: `sudo systemctl restart dhcpd`
 5. Enable DHCPD to run automatically: `sudo systemctl enable dhcpd`
+6. Add DHCP rule to the firewall and reload it `firewall-cmd --add-service=dhcp --permanent`, `firewall-cmd --reload`
