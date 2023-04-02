@@ -2,9 +2,9 @@
 
 Open admin powershell and enter:
 
-`Rename-Computer -NewName "w1"`
+`Rename-Computer -NewName "w2"`
 
-This renames the computer to "w1"
+This renames the computer to "w2"
 
 `Add-Computer -DomainName "sys265" -Credential "SYS265Admin" -Restart`
 
