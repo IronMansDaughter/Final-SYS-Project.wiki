@@ -23,7 +23,7 @@
 
 **Step 1:** Install packages with this command -> `sudo yum install realmd sssd samba-common oddjob oddjob-mkhomedir adcli`
 
-You may need to reinstall some of these packages later if they do not install properly.
+Note: You may need to re-install some of these packages later if they do not install properly.
 
 **Step 2:** Edit the /etc/krb5.conf file and set the default_realm parameter to your domain name 
 
