@@ -52,3 +52,5 @@ Example image below:
 ![image](https://user-images.githubusercontent.com/90567442/229310040-620fbc74-b812-4e26-8e08-086773d69be5.png)
 
 After you you finish editing the netplan file, make sure to save and quit(:wq) and then use the command: `"sudo netplan apply"`, so the changes will be applied
+
+# Ansible Controller and Nodes Configuration 
