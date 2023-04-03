@@ -26,7 +26,7 @@ Adie's Boxes:
 
 Possible Ansible playbooks to use on util:
 
-https://galaxy.ansible.com/geerlingguy/kibana
+https://galaxy.ansible.com/geerlingguy/gitlab
 
 # Milestones:
 
