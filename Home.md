@@ -28,6 +28,10 @@ Possible Ansible playbooks to use on util:
 
 https://galaxy.ansible.com/geerlingguy/gitlab
 
+Docker application
+
+https://github.com/docker/awesome-compose/tree/master/apache-php
+
 # Milestones:
 
 ![image](https://user-images.githubusercontent.com/90567442/227971735-ea6b737d-7d83-4657-8ab9-8089b53f1c9f.png)
