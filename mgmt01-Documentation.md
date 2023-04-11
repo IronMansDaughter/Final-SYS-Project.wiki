@@ -54,9 +54,17 @@ The reverse zone should look something like this:
 
 ![image](https://user-images.githubusercontent.com/90567442/231050615-e4305c58-ca72-4557-a43c-1616425f3d15.png)
 
-![image](https://user-images.githubusercontent.com/90567442/231050334-491dcc8a-630b-490f-994d-ddd0a82f2494.png)
+![image](https://user-images.githubusercontent.com/90567442/231050813-cd67eef3-d3c6-43c1-a851-0d8a04b03f25.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050883-11dd4d06-6f2d-4ef8-8581-ad9863222e7c.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050930-5cb61838-e997-43bb-813c-2f54b65b94c1.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050973-968db889-21c1-4b64-871a-385c60ac1049.png)
 
 `Setting GPO:`
+
+![image](https://user-images.githubusercontent.com/90567442/231050334-491dcc8a-630b-490f-994d-ddd0a82f2494.png)
 
 ![image](https://user-images.githubusercontent.com/90567442/231050412-b10d7bf5-4960-404d-bb11-b4f2db9ba8dd.png)
 
