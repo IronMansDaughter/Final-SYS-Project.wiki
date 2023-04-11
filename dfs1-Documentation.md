@@ -19,3 +19,11 @@
 - In order to fix the Kerberos error, right click the server and hit "manage as" then input the domain user(sys265.local\Administrator) and the password
 
 - The error should go away and the dfs1 server should be online now
+
+# Setting up dfs1 share:
+
+# Installing roles and features for dfs on mgmt1:
+
+Pictures for later 
+
+![image](https://user-images.githubusercontent.com/90567442/231236364-11efece8-5838-4c05-9ca4-ab2e466e2e9d.png)
