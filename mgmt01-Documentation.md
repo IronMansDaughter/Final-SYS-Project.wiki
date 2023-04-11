@@ -44,7 +44,7 @@ The reverse zone should look something like this:
 
 ![image](https://user-images.githubusercontent.com/90567442/229225686-de66dc9f-ba67-4e1d-81db-5ede1d5ecef1.png)
 
-# How to Configure Wallpaper GPO through Management1:
+# How to Configure Wallpaper GPO through Mgmt1:
 
 - Use the photos below for later 
 
