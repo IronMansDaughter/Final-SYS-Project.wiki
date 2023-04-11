@@ -44,4 +44,29 @@ The reverse zone should look something like this:
 
 ![image](https://user-images.githubusercontent.com/90567442/229225686-de66dc9f-ba67-4e1d-81db-5ede1d5ecef1.png)
 
+# How to Configure Wallpaper GPO through Management1:
+
+- Use the photos below for later 
+
+`Setting up the shared folder with your wallpaper:`
+
+![image](https://user-images.githubusercontent.com/90567442/231050486-433e408c-6e0a-4241-b651-f754089e1ba0.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050615-e4305c58-ca72-4557-a43c-1616425f3d15.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050334-491dcc8a-630b-490f-994d-ddd0a82f2494.png)
+
+`Setting GPO:`
+
+![image](https://user-images.githubusercontent.com/90567442/231050412-b10d7bf5-4960-404d-bb11-b4f2db9ba8dd.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050024-511d463f-65ed-43b8-b0d5-dfaf41d3f249.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050257-c88c070a-4070-473b-883f-81d2fe475e0d.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050120-fc26c1d4-5758-4f7b-a143-2b71f5b726e4.png)
+
+![image](https://user-images.githubusercontent.com/90567442/231050202-9a77c1f9-2913-412f-89ea-c2c33e96c706.png)
+
+
 
