@@ -54,3 +54,18 @@ Example image below:
 After you you finish editing the netplan file, make sure to save and quit(:wq) and then use the command: `"sudo netplan apply"`, so the changes will be applied
 
 # Ansible Controller and Nodes Configuration 
+* First you want to make a deployer account on all machines you want to controller with the same account name and password 
+* After that you want to created a /etc/sudoers.d/sys265 file on all these machines, in there you will make sure that all deployer accounts do not need passwords and it will look like this 
+
+![image](https://user-images.githubusercontent.com/90576946/231554461-fa1d95c3-acd1-4be3-82bd-4345eb4848be.png)
+
+* Next as your deployer user on our controller box (MGMT2) we want to create an RSA keypair with a passphrase private key and using ssh-copy-id we will add this public key just generate to the accounts we want to control 
+* To ssh-copy-id a key it will look something like this 
+
+![image](https://user-images.githubusercontent.com/90576946/231554956-d68f5bd6-c05b-4659-8831-81d77d215f8a.png)
+
+* Make sure where it says "id_rsa.pub" that is the path to your public key, I just moved to the directory on which this public key was stored so I did not have to specify it. 
+* After running that command it was ask you would like to connect to whatever box you are moving the key onto and then ask for a password for that key
+* Once you are done that all you have to do is run the following command 
+
+* "ssh-add -t 14400" enter in your password that you entered when you created your keys and from there you can ssh passwordless into the boxes on which you sent your public key to  
