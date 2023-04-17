@@ -16,8 +16,8 @@ sudo -su SYS265Admin
 ```
 ### Change network settings
 
-1. Using nmtui, change IP to 172.16.1.10/24, gateway to 172.16.1.2, DNS to 172.16.1.12 (and .13) and search domains to sys265.local
-2. Save network changes and change the hostname to dhcp1.sys265.local
+1. Using nmtui, change IP to 172.16.1.11/24, gateway to 172.16.1.2, DNS to 172.16.1.12 (and .13) and search domains to sys265.local
+2. Save network changes and change the hostname to dhcp2.sys265.local
 3. Restart the Computer
 
 ### Install DHCP server
