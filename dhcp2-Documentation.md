@@ -1,5 +1,7 @@
 # Configuration steps:
 
+[ALL CONFIG FILES FOR THIS MACHINE ARE FOUND HERE](https://github.com/IronMansDaughter/Final-SYS-Project/tree/main/dhcp2)
+
 ### Initial account creation
 ```
 # Login as root
