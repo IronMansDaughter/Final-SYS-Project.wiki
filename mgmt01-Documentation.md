@@ -206,9 +206,9 @@ Step 12: When selecting your Primary member, you should select DFS1 and select F
 
 ![image](https://user-images.githubusercontent.com/90567442/231239728-61b3d706-0c15-48e5-a8c5-3d6bd5bc0894.png)
 
-Step 13: Under Confirmation you should see that everything says "Success"
-
 ![image](https://user-images.githubusercontent.com/90567442/231239827-d3042762-7c75-4909-8e30-ebb6e0cc8a1c.png)
+
+Step 13: Under Confirmation you should see that everything says "Success"
 
 ![image](https://user-images.githubusercontent.com/90567442/231240062-d90e95ec-f8a5-4410-8a61-aab84579966d.png)
 
