@@ -78,7 +78,7 @@ Step 1: Navigate to Group Policy Managemnet -> right click on sys265.local -> se
 
 ![image](https://user-images.githubusercontent.com/90567442/231050334-491dcc8a-630b-490f-994d-ddd0a82f2494.png)
 
-Step 2: Name the new GPO "NWallpaper -> click ok
+Step 2: Name the new GPO "NWallpaper" -> click ok
 
 ![image](https://user-images.githubusercontent.com/90567442/231050412-b10d7bf5-4960-404d-bb11-b4f2db9ba8dd.png)
 
@@ -104,3 +104,54 @@ Step 8: Close the Group Policy Management Editor and link the GPO to the appropr
 
 Step 9: Wait for the group policy to propagate to the client computers, or force the update by running "gpupdate /force" on the client computers.
 
+
+# How to Configure a GPO for Remote Desktop
+
+Step 1: Navigate to Group Policy Managemnet -> right click on sys265.local -> select "Create a GPO in this domain, and Link it here..."
+
+![image](https://user-images.githubusercontent.com/90567442/233138036-dbdf9d85-b4e7-441f-884f-4b75ca2af886.png)
+
+Step 2: Name the new GPO "Remote Desktop Policy" -> click ok
+
+![image](https://user-images.githubusercontent.com/90567442/233138422-fa97c11e-30b2-4c9f-8a34-6e758a3aebf3.png)
+
+Step 3: Right-click on the new GPO and select "Edit" to open the Group Policy Editor.
+
+![image](https://user-images.githubusercontent.com/90567442/233138808-2b9c53c9-12b8-44da-9f51-89c9384d58e4.png)
+
+Step 4: Navigate to Computer Configuration > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections. Double-click on "Allow users to connect remotely using Remote Desktop Services" policy.
+
+![image](https://user-images.githubusercontent.com/90567442/233139329-2377c3a4-099a-49de-b13d-e0631801143a.png)
+![image](https://user-images.githubusercontent.com/90567442/233139822-b1c386a9-5ef5-4718-88c2-c1ee9af0c48d.png)
+
+Step 5: Select the "Enabled" option, and then click on "Show" under "Options." -> In the "Show Contents" dialog box, select the "Add" button and add the user or group that should be allowed to connect remotely. -> Click OK to save the changes and close the dialog boxes. -> Close the Group Policy Editor and link the GPO to the appropriate OU or domain. -> Restart the computers you applied the GPO to and now you should be able to remote desktop between the computers.
+
+`Trouble-shooting:`
+
+`Change Firewall Settings`
+
+Step 1: Type allow an app through windows firewall in the search box and then click the best match one.
+
+Step 2: Click Change settings on the top right corner.
+
+Step 3: Find Remote Desktop and then check the box under the Private tab. Click OK to save changes.
+
+![image](https://user-images.githubusercontent.com/90567442/233142012-56e5bf0f-f55b-4bcb-9756-256b9e2385ee.png)
+
+Step 4: The GPO should now be in affect and the wallpaper should work.
+
+`Allow Remote Desktop Connections If Not Allowed to Computer`
+
+Step 1: Press the Win key and the I key at the same time to open Settings.
+
+Step 2: Click Update & Security and then go to the For developers section.
+
+Step 3: Find Change settings to allow remote connections to this computer in the right panel and then click Show settings next to it.
+
+Step 4: Click on the Remote tab
+
+Step 5: Check the box next to Allow Remote Assistance Connections to this Computer. Click Apply and OK to save changes.
+
+![image](https://user-images.githubusercontent.com/90567442/233143233-5d5958fd-90d0-41eb-a835-a641dadb8539.png)
+
+Step 6: The Remote desktop issue should be fixed now and the GPO can take place
