@@ -155,3 +155,63 @@ Step 5: Check the box next to Allow Remote Assistance Connections to this Comput
 ![image](https://user-images.githubusercontent.com/90567442/233143233-5d5958fd-90d0-41eb-a835-a641dadb8539.png)
 
 Step 6: The Remote desktop issue should be fixed now and the GPO can take place
+
+# Setting up dfs1 share:
+
+# Installing roles and features for dfs on mgmt1:
+
+Step 1: Navigate yourself to the server manger and then goes to the add roles and features wizard -> once there select the dfs1 as your server and then in server roles, Select DFS Replication and DFS Namespaces under File and Storage Services and File and iSCSl Services -> also install DFS Management Tools
+
+![image](https://user-images.githubusercontent.com/90567442/231238764-cb7f23e9-16fd-417f-a16b-15c84c7ae95a.png)
+
+Step 2: After all of that, the installation should show that both DFS Namespaces and Replication have successfully installed, as well as DFS Management Tools
+
+![image](https://user-images.githubusercontent.com/90567442/231236364-11efece8-5838-4c05-9ca4-ab2e466e2e9d.png)
+
+Step 3: Open up the DFS manager -> create a Namespaces -> then type mgmt1 into the server section and click next
+
+![image](https://user-images.githubusercontent.com/90567442/231237066-f36a5e81-2ea4-4bdf-846f-5799e21b736f.png)
+
+Step 4: In the Namespace Name and Settings option -> create a new share and name the share "dfsshare" -> slecect edit settings
+
+![image](https://user-images.githubusercontent.com/90567442/231237392-1ebc1b09-80d3-4aac-a6d0-db3b466e6169.png)
+
+Step 5: In the edit settings pop up, write mgmt1 in the namespace server box, then select dfsshare as the shared folder and take note of the local path -> select the "All users have read and write permissions" option
+
+![image](https://user-images.githubusercontent.com/90567442/231237528-6081ec09-34db-40ad-a64d-b9ff7563c306.png)
+
+Step 6: click next and then in the Namespace Type should be set to "Domain-based namespace" and take note of the path -> click next
+
+![image](https://user-images.githubusercontent.com/90567442/231237746-03527a0d-e078-4b23-974a-3ff679e0f0cc.png)
+
+Step 7: Under DFS Management you should now see that under the Namespaces tab there is one called \\sys265.local\dfsshare and it should be enabled
+
+![image](https://user-images.githubusercontent.com/90567442/231238305-a1b520e3-7087-49cd-b4ad-c8ac74e468fb.png)
+
+Step 8: Click New Folder... and then name it "SYS-265 Final" and add the targets "\\dfs1.sys265.local\dfs1"  and "\\dfs2.sys265.local\dfs2" -> then click add
+
+![image](https://user-images.githubusercontent.com/90567442/231238408-b6ab4c7b-5106-443a-b955-302d3181ab03.png)
+
+Step 9: You should see the following pop up and then click yes
+
+![image](https://user-images.githubusercontent.com/90567442/231239568-7695d559-47a5-4b79-8e35-ab2020d39d03.png)
+
+Step 10: Next go to the "Replicate Folder Wizard" then in the Replication group name box, it should be sys265.local'dfsshare'sys265Final and the folder name should say "SYS 265 Final"
+
+![image](https://user-images.githubusercontent.com/90567442/231239655-368ee9c7-1ad5-45d4-bbe7-e84159e0e31c.png)
+
+Step 11: Your Replication Eligibility should now look like the following:
+
+![image](https://user-images.githubusercontent.com/90567442/231239728-61b3d706-0c15-48e5-a8c5-3d6bd5bc0894.png)
+
+Step 12: When selecting your Primary member, you should select DFS1 and select Full mesh
+
+![image](https://user-images.githubusercontent.com/90567442/231239827-d3042762-7c75-4909-8e30-ebb6e0cc8a1c.png)
+
+Step 13: Under Confirmation you should see that everything says "Success"
+
+![image](https://user-images.githubusercontent.com/90567442/231240062-d90e95ec-f8a5-4410-8a61-aab84579966d.png)
+
+Step 14: In DFS Management under Replication you should now see "sys265.local\dfsshare\sys-265final"
+
+![image](https://user-images.githubusercontent.com/90567442/231240174-eb2a01de-c4f7-44b4-b636-753f0c45ef15.png)
