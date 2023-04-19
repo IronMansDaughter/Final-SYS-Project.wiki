@@ -46,8 +46,6 @@ The reverse zone should look something like this:
 
 # How to Configure Wallpaper GPO through Mgmt1:
 
-- Use the photos below for later 
-
 `Setting up the shared folder with your wallpaper:`
 
 ![image](https://user-images.githubusercontent.com/90567442/231050486-433e408c-6e0a-4241-b651-f754089e1ba0.png)
