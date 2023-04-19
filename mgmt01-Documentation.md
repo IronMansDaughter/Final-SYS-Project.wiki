@@ -215,3 +215,5 @@ Step 13: Under Confirmation you should see that everything says "Success"
 Step 14: In DFS Management under Replication you should now see "sys265.local\dfsshare\sys-265final"
 
 ![image](https://user-images.githubusercontent.com/90567442/231240174-eb2a01de-c4f7-44b4-b636-753f0c45ef15.png)
+
+# Adding User Profiles and Home Directories
