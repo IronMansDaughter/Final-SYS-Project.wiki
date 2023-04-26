@@ -127,6 +127,8 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 
 ![image](https://user-images.githubusercontent.com/90576946/234716360-7974aa4a-49fa-45c4-911b-0a3f476fb991.png)
 
+# Add new Windows domain user with Ansible
+
 
 
 
