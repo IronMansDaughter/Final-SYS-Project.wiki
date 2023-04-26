@@ -72,6 +72,16 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 
 # Ansible Playbook Installation 
 * I chose to do a ansible-galaxy package called "geerlinguy.ntp" 
-* first you want to install our package so we go 
+* first you want to install the role so we go 
 * "ansible-galaxy install geerlingguy.ntp"
-* 
+* from there we have to create a .yml file for it to use it on a target system
+* This is what are ntp.yml file looks like 
+
+![image](https://user-images.githubusercontent.com/90576946/234713574-e049b677-45e3-445a-8f98-b63fefffabd6.png)
+
+* Now we have to go to our inventory.txt and make sure our tag for our target host is specified so it would be [util1] 
+* From there to run this playbook we would go 
+* "ansible-playbook -i inventory.txt ntp.yml"
+* However, we did not put any tasks down for the playbook to change so that is where you would go in and for example put in the new timezone if you wanted to change it. 
+
+#
