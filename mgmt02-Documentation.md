@@ -113,9 +113,19 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 
 ![image](https://user-images.githubusercontent.com/90576946/234715951-9547903c-9a23-4347-94fa-8d247fb954fa.png)
 
+# Adding new user with Ansible 
 
+* Again we want to add this new .yml file into the same directory as before and configure it.
 
+![image](https://user-images.githubusercontent.com/90576946/234716108-2e292c52-09a9-4cfd-93bb-f0b756a272bf.png)
 
+* Now to run it we would do the same thing as before 
+
+![image](https://user-images.githubusercontent.com/90576946/234716239-abf46c9e-5a74-436b-90ee-12c2810d55f3.png)
+
+* Now to check for the new user we are going to head over to util 1 and type the command "cat /etc/passwd" and at the very bottom you will see your new user
+
+![image](https://user-images.githubusercontent.com/90576946/234716360-7974aa4a-49fa-45c4-911b-0a3f476fb991.png)
 
 
 
