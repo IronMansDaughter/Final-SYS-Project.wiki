@@ -217,3 +217,39 @@ Step 14: In DFS Management under Replication you should now see "sys265.local\df
 ![image](https://user-images.githubusercontent.com/90567442/231240174-eb2a01de-c4f7-44b4-b636-753f0c45ef15.png)
 
 # Adding User Profiles and Home Directories
+
+`Configure the Group Policy:`
+
+Step 1: Create a GPO and then open the Group Policy Management Editor.
+
+Step 2: Navigate to the policy setting "User Configuration > Policies > Windows Settings > Folder Redirection."
+
+![image](https://user-images.githubusercontent.com/90567442/234713894-f42b267d-e708-4f4f-97bd-bd78812fead2.png)
+
+Step 3: Right-click the "Documents" folder and select "Properties." -> In the "Target" tab, select "Redirect to the following location."
+
+Step 4: Enter the UNC path to the DFS share as the target path. For example, \\dfs1.sys265.local\dfs1
+
+Step 5: Check "Create a folder for each user under the root path."
+
+![image](https://user-images.githubusercontent.com/90567442/234713715-dc27b59d-df4b-4e21-a0d9-a23520b19f05.png)
+
+Step 6: Repeat steps 3-5 for other folders such as Desktop, Downloads, Favorites, etc.
+
+Step 7: After applying all these changes, close out of your tabs. -> then link that GPO to the correct OUI that has the right users in it. It should look like the images below and say enabled.
+
+![image](https://user-images.githubusercontent.com/90567442/234714275-565af91b-2f38-4cff-930a-17981573480d.png)
+
+![image](https://user-images.githubusercontent.com/90567442/234714371-ab5d6ccd-13ca-4bd6-a6d9-b40f6b79195b.png)
+
+Step 8: Apply the Group Policy by going onto the correct accounts on w1 and w2 and then open PowerShell with admin privileges. -> Complete the GPO update by using the command, "gpupdate /force". Then the computer will ask you if it can logoff, say yes. 
+
+Step 9: Log back in and go to file explorer -> right click a folder like desktop and you should see that the path will now point to the dfs share. You should also see the at the bottom on file explorer once you click on a folder you will see "State: Online" which signifies that it is connected to the dfs share. 
+
+![image](https://user-images.githubusercontent.com/90567442/234714552-7b7a2209-2356-4945-b4e2-b8370f10442d.png)
+
+Step 10: Another form of verification is to see the user profiles and directories on the dfsshare "Explorer". -> Here you can actually see the user's directories and their folder's and you can have access to whatever is in those folder.
+
+![image](https://user-images.githubusercontent.com/90567442/234714622-d645de16-f561-4b68-92b3-5019247e1ab9.png)
+
+Step 11: It should be noted that you need to make should the security privilege's are set correctly so the users have access to the dfs share and so the user that you are using on mgmt1 can see and access what is inside the user's directory folder on the dfs share "Explorer". 
