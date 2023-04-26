@@ -101,3 +101,22 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 
 # Installing Yum Packages with Ansible 
 
+* Same thing as before we want to create another playbook in the same directory for our target host which will be docker in this example
+
+![image](https://user-images.githubusercontent.com/90576946/234715694-408e8fba-a861-49a8-9c59-a9166962b372.png)
+
+* From there you do the same thing as before when running a playbook just make sure you specify the playbook you want to run, if it worked it should look like so: 
+
+![image](https://user-images.githubusercontent.com/90576946/234715840-17ed943b-6386-4a63-8749-794abec4356b.png)
+
+* To make sure that it was installed go to your docker box or ssh into it either one will work and do the following command 
+
+![image](https://user-images.githubusercontent.com/90576946/234715951-9547903c-9a23-4347-94fa-8d247fb954fa.png)
+
+
+
+
+
+
+
+
