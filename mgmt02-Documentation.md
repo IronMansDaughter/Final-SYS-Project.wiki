@@ -84,4 +84,20 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 * "ansible-playbook -i inventory.txt ntp.yml"
 * However, we did not put any tasks down for the playbook to change so that is where you would go in and for example put in the new timezone if you wanted to change it. 
 
-#
+# Installing apt-packages with ansible
+* First thing we want to do is create our playbook in the same directory as before and configure it (watch out for syntax errors) 
+
+![image](https://user-images.githubusercontent.com/90576946/234715078-818ecbb3-b035-4cc0-968a-57a487102f6a.png)
+
+* Now we want to run this playbook so that it will install the apt package to our intended destination
+* If successful it will look like so 
+
+![image](https://user-images.githubusercontent.com/90576946/234715319-b1e18eaf-417c-469c-8209-51bbe45b7b4b.png)
+
+* Now to check if it worked you can go over to docker and do the follow command and you should get the same output
+
+![image](https://user-images.githubusercontent.com/90576946/234715417-cd2177f9-687d-490c-943f-42e36653af56.png)
+
+
+# Installing Yum Packages with Ansible 
+
