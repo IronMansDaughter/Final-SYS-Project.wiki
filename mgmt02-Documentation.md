@@ -69,3 +69,9 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 * Once you are done that all you have to do is run the following command 
 
 * "ssh-add -t 14400" enter in your password that you entered when you created your keys and from there you can ssh passwordless into the boxes on which you sent your public key to  
+
+# Ansible Playbook Installation 
+* I chose to do a ansible-galaxy package called "geerlinguy.ntp" 
+* first you want to install our package so we go 
+* "ansible-galaxy install geerlingguy.ntp"
+* 
