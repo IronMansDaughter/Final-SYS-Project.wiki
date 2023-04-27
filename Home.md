@@ -48,7 +48,3 @@ dfs1 = 172.16.1.6
 
 dfs2 = 172.16.1.7
 
-# Accounts and Passwords:
-
-- All account names should be "SYS265Admin".
-- All passwords should be "SYS265Admin". 
