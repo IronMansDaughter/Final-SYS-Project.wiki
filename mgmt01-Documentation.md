@@ -253,3 +253,12 @@ Step 10: Another form of verification is to see the user profiles and directorie
 ![image](https://user-images.githubusercontent.com/90567442/234714622-d645de16-f561-4b68-92b3-5019247e1ab9.png)
 
 Step 11: It should be noted that you need to make should the security privilege's are set correctly so the users have access to the dfs share and so the user that you are using on mgmt1 can see and access what is inside the user's directory folder on the dfs share "Explorer". 
+
+# Add linux-admins security group & user. 
+
+1. Open server manager
+2. Open Tools>Active Directory Users and Computers
+3. Navigate to users
+4. Add the user `linuxadmin`
+5. Add the security group `linux-admins`
+6. Add linuxadmin to linux-admins group (go to properties tab of linux-admins group)
