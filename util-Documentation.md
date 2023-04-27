@@ -47,4 +47,10 @@ Output should look like this:
 
 ![image](https://user-images.githubusercontent.com/90567442/229548811-c72d3ef7-d4c2-49b8-9512-5c099110fe02.png)
 
+**Step 7:** Append the domain group to /etc/sudoers with `visudo`: 
+```
+## Allows people in group linux-admins@sys265.local to run all commands
+%linux-admins@sys265.local ALL=(ALL) ALL
+```
+
 ALL DONE!!!
