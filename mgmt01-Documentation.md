@@ -156,7 +156,7 @@ Step 5: Check the box next to Allow Remote Assistance Connections to this Comput
 
 Step 6: The Remote desktop issue should be fixed now and the GPO can take place
 
-# Setting up dfs1 share:
+# Setting up dfs share:
 
 # Installing roles and features for dfs on mgmt1:
 
