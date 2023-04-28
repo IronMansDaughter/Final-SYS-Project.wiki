@@ -28,7 +28,7 @@ Possible Ansible playbooks to use on util:
 
 https://galaxy.ansible.com/geerlingguy/gitlab
 
-Docker application
+Docker application (Web shell)
 
 https://github.com/docker/awesome-compose/tree/master/apache-php
 
