@@ -70,19 +70,20 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 
 * "ssh-add -t 14400" enter in your password that you entered when you created your keys and from there you can ssh passwordless into the boxes on which you sent your public key to  
 
-# Ansible Playbook Installation 
-* I chose to do a ansible-galaxy package called "geerlinguy.ntp" 
-* first you want to install the role so we go 
-* "ansible-galaxy install geerlingguy.ntp"
-* from there we have to create a .yml file for it to use it on a target system
-* This is what are ntp.yml file looks like 
+# Ansible Service Installation
+* We chose to do a ansible-galaxy package called "geerlinguy.nginx"
+* First thing we do is download this package in our roles sub directory we created inside of our ansible directory, the command looks like this 
+* "ansible-galaxy install geerlingguy.nginx"
+* From there we have to create our .yml playbook for this to be configured to a server so we created a file called "nginx.yml" and this is what the configuration looked like: 
 
-![image](https://user-images.githubusercontent.com/90576946/234713574-e049b677-45e3-445a-8f98-b63fefffabd6.png)
+![image](https://user-images.githubusercontent.com/90576946/235032494-b1e39187-3bb0-431f-899b-0fc7f04852fd.png)
 
-* Now we have to go to our inventory.txt and make sure our tag for our target host is specified so it would be [util1] 
-* From there to run this playbook we would go 
-* "ansible-playbook -i inventory.txt ntp.yml"
-* However, we did not put any tasks down for the playbook to change so that is where you would go in and for example put in the new timezone if you wanted to change it. 
+* Now we have to run this playbook and to do that you have to do the following command 
+* "ansible-playbook -i inventory.txt nginx.yml" 
+* This will install the server onto your target host and from there you can go to our windows workstation and browse to util1 nginx server through the ip address. 
+ 
+![image](https://user-images.githubusercontent.com/90576946/235032815-99c8a8c5-fc4f-4fc5-aebf-cdfac2eacba6.png)
+
 
 # Installing apt-packages with ansible
 * First thing we want to do is create our playbook in the same directory as before and configure it (watch out for syntax errors) 
