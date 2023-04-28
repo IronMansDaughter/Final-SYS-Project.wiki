@@ -129,14 +129,21 @@ After you you finish editing the netplan file, make sure to save and quit(:wq) a
 ![image](https://user-images.githubusercontent.com/90576946/234716360-7974aa4a-49fa-45c4-911b-0a3f476fb991.png)
 
 # Add new Windows domain user with Ansible 
-* First we want to download a certain module to use and that is called the "community.windows.win_domain_user" ansible module
+* First we want to download a certain module to use and that is called the "ansible.windows" ansible module
 * From there we can configure our .yml file in the same directory as before 
 
-![image](https://user-images.githubusercontent.com/90576946/235033192-74bfd473-aa07-4a28-89ce-8fda3f2c6649.png)
+```
+- name: Windows Domain User Creation
+  hosts: windows
+  gather_facts: no
+  tasks:
+  - name: Create User testuser
+    win_shell: New-ADUser -Name "testuser" -AccountPassword (ConvertTo-SecureString "SYS265Admin" -AsPlainText -Force) -Enabled $true -UserPrincipalName "testuser@sys265.local" -PasswordNeverExpires $true -Path "CN=Users,DC=sys265,DC=local"
+```
 
 * Then you have to install ansible on the windows box that you are targeting which is mgmt1 for us. All you have to do is install chocolatey then from there use the choco command to install ansible 
-* "choco install ansile"
+* "choco install ansible"
 * Now once both systems have ansible you can run the playbook as we do before 
 * "ansible-playbook -i inventory.txt specific_file.yml" 
-* Now you can check your OU and your user will be there with your new grou
+* Now you can check your OU and your user will be added.
 
